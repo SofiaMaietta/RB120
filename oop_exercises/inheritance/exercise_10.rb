@@ -1,0 +1,19 @@
+# August 1, 2025        Transportation
+
+# Create a module named Transportation that contains three classes: Vehicle, Truck, and Car. Truck and Car should both inherit from Vehicle.
+
+module Transportation
+
+  class Vehicle
+  end 
+
+  class Truck < Vehicle
+  end 
+
+  class Car < Vehicle
+  end 
+end 
+
+# Reminder - We can instantiate a class that's contained in a module by invoking the following:
+
+Transportation::Truck.new
